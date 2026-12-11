@@ -23,7 +23,7 @@
     <!-- Header / Navbar -->
     <header class="w-full max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
         <div class="flex items-center gap-3">
-            <img src="{{ asset('images/logo.png') }}" alt="{{ config('app.name') }}" class="h-10 w-auto object-contain">
+            <img src="{{ asset('images/logo.png') }}" alt="{{ config('app.name') }}" class="h-16 w-auto object-contain">
             <span class="font-bold text-xl tracking-tight text-amber-950">{{ config('app.name', 'Wood Furniture Shop') }}</span>
         </div>
 

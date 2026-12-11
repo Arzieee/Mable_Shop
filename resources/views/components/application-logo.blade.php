@@ -1,1 +1,1 @@
-<img src="{{ asset('images/logo.png') }}" alt="Logo Wood Furniture" {{ $attributes->merge(['class' => 'h-9 w-auto']) }}>
+<img src="{{ asset('images/logo.png') }}" alt="{{ config('app.name', 'Wood Furniture Shop') }}" {{ $attributes->merge(['class' => 'object-contain']) }}>
