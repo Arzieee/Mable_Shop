@@ -6,9 +6,9 @@ use Illuminate\Database\Eloquent\Model;
 
 class detailpesanan extends Model
 {
-    public function barang()
+    public function Barang()
     {
-        return $this->belongsTo('App\Models\barang', 'barang_id', 'id');
+        return $this->belongsTo(Barang::class, 'barang_id', 'id');
     }
     public function pesanan()
     {

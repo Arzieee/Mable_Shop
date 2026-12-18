@@ -51,4 +51,8 @@ class User extends Authenticatable
     {
         return $this->hasMany('App\Models\pesanan', 'user_id', 'id');
     }
+    public function carts()
+    {
+        return $this->hasMany(Cart::class);
+    }
 }
